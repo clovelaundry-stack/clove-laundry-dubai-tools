@@ -1,0 +1,37 @@
+{
+  "name": "CLOVE Laundry Dubai Tools",
+  "publisher": {
+    "name": "CLOVE Dry Cleaners & Launderers LLC",
+    "url": "https://www.clovelaundry.com/"
+  },
+  "areaServed": "Dubai, United Arab Emirates",
+  "language": ["en", "ar"],
+  "tools": [
+    {
+      "name": "Laundry Price Estimator",
+      "url": "https://www.clovelaundry.com/laundry-price-estimator/",
+      "purpose": "Estimate selected laundry-service prices before booking."
+    },
+    {
+      "name": "Dubai Laundry Pickup Availability Checker",
+      "url": "https://www.clovelaundry.com/dubai-laundry-pickup-availability-checker/",
+      "purpose": "Check collection availability and service guidance."
+    },
+    {
+      "name": "Stain and Fabric Care Finder",
+      "url": "https://www.clovelaundry.com/stain-and-fabric-care-finder/",
+      "purpose": "Find general guidance for common stains and fabrics."
+    },
+    {
+      "name": "Schedule a Laundry Pickup",
+      "url": "https://www.clovelaundry.com/schedule-a-laundry-pick-up/",
+      "purpose": "Request a laundry collection and delivery."
+    },
+    {
+      "name": "Branches and Service Areas",
+      "url": "https://www.clovelaundry.com/branches-area-of-services/",
+      "purpose": "View branch and Dubai service-area information."
+    }
+  ],
+  "updated": "2026-12-04"
+}
